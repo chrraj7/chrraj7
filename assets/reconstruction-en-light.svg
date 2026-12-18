@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rebuild plan, bottom up: first the foundation (free software, self-hosted, spare time), then the S-Aloha solution, then the purpose: being useful to society. Estimated time: as long as it takes.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset="1" stop-color="#E2E8F0"/></linearGradient></defs>
+<style>.a{animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:ease-out}.bar{transform-box:fill-box;transform-origin:left center}.c{stroke-dasharray:1;}@keyframes b0{0%,2%{transform:scaleX(0);opacity:0}16%,94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(0);opacity:0}}@keyframes t0{0%,12%{opacity:0}18%,94%{opacity:1}100%{opacity:0}}.b0{animation-name:b0}.t0{animation-name:t0}@keyframes c0{0%,16%{stroke-dashoffset:1;opacity:0}24%,94%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:1;opacity:0}}.c0{animation-name:c0}@keyframes b1{0%,24%{transform:scaleX(0);opacity:0}38%,94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(0);opacity:0}}@keyframes t1{0%,34%{opacity:0}40%,94%{opacity:1}100%{opacity:0}}.b1{animation-name:b1}.t1{animation-name:t1}@keyframes c1{0%,38%{stroke-dashoffset:1;opacity:0}46%,94%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:1;opacity:0}}.c1{animation-name:c1}@keyframes b2{0%,46%{transform:scaleX(0);opacity:0}60%,94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(0);opacity:0}}@keyframes t2{0%,56%{opacity:0}62%,94%{opacity:1}100%{opacity:0}}.b2{animation-name:b2}.t2{animation-name:t2}@keyframes f{0%,62%{opacity:0}70%,94%{opacity:1}100%{opacity:0}}.f{animation-name:f}@media (prefers-reduced-motion:reduce){.a{animation:none}}</style>
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+<g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<text x="48" y="62" font-size="16" font-weight="600" letter-spacing="3" fill="#0284C7">REBUILD PLAN</text>
+<text x="416" y="62" font-size="14" text-anchor="middle" fill="#475569">Wave 1</text>
+<text x="710" y="62" font-size="14" text-anchor="middle" fill="#475569">Wave 2</text>
+<path d="M563 80V276" stroke="#94A3B8" stroke-opacity="0.5" stroke-dasharray="4 6"/>
+<text x="1003" y="62" font-size="14" text-anchor="middle" fill="#475569">Wave 3</text>
+<path d="M857 80V276" stroke="#94A3B8" stroke-opacity="0.5" stroke-dasharray="4 6"/>
+<path d="M270 80H1150" stroke="#94A3B8" stroke-opacity="0.5"/>
+<text x="48" y="253" font-size="16" font-weight="600" fill="#0F172A">Tier 0 · Foundation</text>
+<rect class="a bar b0" x="282" y="228" width="269" height="40" rx="20" fill="#FFFFFF" stroke="#94A3B8"/>
+<text class="a t0" x="416" y="253" font-size="14" font-weight="600" text-anchor="middle" fill="#0F172A">Free · self-hosted · spare time</text>
+<path class="a c c0" pathLength="1" d="M551 248H563V192H575M568 187L575 192L568 197" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="197" font-size="16" font-weight="600" fill="#0F172A">Tier 1 · Solution</text>
+<rect class="a bar b1" x="575" y="172" width="270" height="40" rx="20" fill="#0284C7" stroke="#0284C7"/>
+<text class="a t1" x="710" y="197" font-size="14" font-weight="600" text-anchor="middle" fill="#FFFFFF">S-Aloha</text>
+<path class="a c c1" pathLength="1" d="M845 192H857V136H869M862 131L869 136L862 141" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="141" font-size="16" font-weight="600" fill="#0F172A">Tier 2 · Purpose</text>
+<rect class="a bar b2" x="869" y="116" width="269" height="40" rx="20" fill="#0F172A" stroke="#0F172A"/>
+<text class="a t2" x="1003" y="141" font-size="14" font-weight="600" text-anchor="middle" fill="#FFFFFF">Useful to society</text>
+<text class="a f" x="1150" y="298" font-size="14" font-style="italic" text-anchor="end" fill="#475569">Estimated time: as long as it takes · the product first</text>
+</g></svg>
