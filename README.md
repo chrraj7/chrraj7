@@ -1,66 +1,59 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Leipa — un passionné d'informatique qui apporte sa part à S-Aloha, un ITSM libre" src="assets/banner-light.svg" width="100%">
+  <img alt="Leipa — un passionné de technologie qui veut apporter quelque chose d'utile à la société" src="assets/banner-light.svg" width="100%">
 </picture>
 
-<div align="center">
+<div align="center"><b>Français</b> · <a href="#english">English</a></div>
 
-[![S-Aloha](https://img.shields.io/badge/S--Aloha-ITSM%20libre-0284C7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chrraj7/S-Aloha)
-[![Licence](https://img.shields.io/badge/AGPLv3-100%25%20libre-22C55E?style=for-the-badge)](https://github.com/chrraj7/S-Aloha/blob/main/LICENSE)
-[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%99%A5-DB2777?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/chrraj7)
+Passionné de technologie, je veux apporter quelque chose d'utile à la société et aider ceux qui en ont besoin, sur mon temps libre. Ma part s'appelle **[S-Aloha](https://github.com/chrraj7/S-Aloha)** ; l'œuvre collective y prime toujours sur celui qui la maintient.
 
-</div>
+S-Aloha est née d'un besoin : offrir une alternative simple, libre et auto-hébergée pour gérer un système d'information au quotidien, aider à le rendre conforme à NIS 2 et se préparer à le reconstruire en cas de coup dur.
 
-Passionné de technologie, je mets mon énergie au service d'un projet utile à la société : **S-Aloha**. Ici, l'œuvre collective prime toujours sur celui qui la maintient.
+Ses fonctionnalités de base couvrent les pratiques ITIL, la CMDB et la conformité. Des fonctionnalités optionnelles, que chaque organisation active ou non, aident à trier les tickets, à tenir la CMDB à jour et ouvrent S-Aloha aux assistants de ses utilisateurs.
 
-<sub>*Passionate about technology, I contribute to something useful for society: **S-Aloha**. The project will always matter more than whoever maintains it.*</sub>
+Pour préparer une reconstruction, S-Aloha cartographie le système d'information en trois tiers. Voici ma propre carte.
 
-### ⚡ En ce moment · <sub>*Right now*</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/reconstruction-fr-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/reconstruction-fr-light.svg">
+  <img alt="Plan de reconstruction, de bas en haut : d'abord le socle (logiciel libre, auto-hébergé, temps libre), puis la solution S-Aloha, puis le métier : être utile à la société. Durée estimée : le temps qu'il faut." src="assets/reconstruction-fr-light.svg" width="100%">
+</picture>
 
-- 🧭 **S-Aloha** est en version stable depuis novembre 2026. Ma priorité : consolider l'existant avant d'empiler les fonctionnalités. Un bon produit d'abord.
-  <sub>*S-Aloha has been stable since November 2026. My priority: consolidating the foundation before adding features. A good product first.*</sub>
-- ✨ L'outil aide à **trier les tickets**, à **maintenir la CMDB à jour** et s'ouvre à vos assistants via un **serveur MCP**. L'agent garde toujours la main : rien n'est appliqué automatiquement.
-  <sub>*It helps triage tickets, keep the CMDB up to date, and connects to your assistants through an MCP server. The agent always decides—nothing is applied automatically.*</sub>
-- 🛡️ **Cartographie, résilience et NIS 2** au même endroit : CMDB en trois tiers, plan de reconstruction et évaluation selon le référentiel de l'ANSSI.
-  <sub>*Mapping, resilience, and NIS 2 in one tool: a three-tier CMDB, rebuild plans, and assessment against the ANSSI framework.*</sub>
-- 🏠 **100 % auto-hébergé** : tout tourne chez vous, vos données ne quittent jamais votre infrastructure.
-  <sub>*100% self-hosted: everything runs on your premises, and your data never leaves your infrastructure.*</sub>
-
-### 🧩 S-Aloha en un coup d'œil · <sub>*At a glance*</sub>
-
-| | |
+| Plan de reconstruction | |
 |---|---|
-| ✨ **Assistance** | Tri assisté des tickets, CMDB assistée, serveur MCP · <sub>*assisted ticket triage, assisted CMDB, MCP server*</sub> |
-| 🎫 **Service desk** | Incidents, demandes, problèmes, changements · <sub>*incidents, requests, problems, changes*</sub> |
-| 🗺️ **CMDB** | Découverte réseau, cartographie trois tiers, plan de reconstruction · <sub>*network discovery, three-tier mapping, rebuild plan*</sub> |
-| 📈 **Pilotage** | SLA, tableau de bord, console « ce qui vous attend » · <sub>*SLAs, dashboards, a console of what needs you now*</sub> |
-| 📚 **Savoir** | Base de connaissances, amélioration continue, projets · <sub>*knowledge base, continual improvement, projects*</sub> |
-| 🔐 **Conformité** | NIS 2, déclarations réglementaires, journal d'audit, droits par périmètre · <sub>*NIS 2, regulatory notifications, audit trail, scoped permissions*</sub> |
-| 📱 **Mobile** | [S-Aloha Mobile](https://github.com/chrraj7/S-Aloha-mobile), iOS et Android · <sub>*iOS and Android*</sub> |
+| **Tier 2 · Métier** | Apporter quelque chose d'utile à la société, aider ceux qui en ont besoin |
+| **Tier 1 · Solution** | [S-Aloha](https://github.com/chrraj7/S-Aloha), une plateforme ITSM libre qui aide à tenir un SI au quotidien et à le reconstruire après une attaque <br> [![Dernière version](https://img.shields.io/github/v/release/chrraj7/S-Aloha?style=flat-square&label=version&color=0284C7)](https://github.com/chrraj7/S-Aloha/releases/latest) · [Documentation](https://chrraj7.github.io/S-Aloha/) · [Application mobile](https://github.com/chrraj7/S-Aloha-mobile) |
+| **Tier 0 · Socle** | Logiciel libre, auto-hébergé, sans édition payante ; mon temps libre |
+| **Ordre de reconstruction** | Le socle, la solution, puis le métier. Un bon produit d'abord |
+| **Point de défaillance unique** | Le mainteneur |
+| **Plan de secours** | Vous : [`good first issue`](https://github.com/chrraj7/S-Aloha/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [`help wanted`](https://github.com/chrraj7/S-Aloha/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) · [Discussions](https://github.com/chrraj7/S-Aloha/discussions) · [GitHub Sponsors](https://github.com/sponsors/chrraj7) |
 
-📖 [Documentation en ligne](https://chrraj7.github.io/S-Aloha/) · <sub>*online documentation*</sub>
+---
 
-### 🧰 Stack technique · <sub>*Tech stack*</sub>
+<div align="center"><a id="english"></a><a href="#top">Français</a> · <b>English</b></div>
 
-<p>
-  <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
-</p>
+Passionate about technology, I want to bring something useful to society and help those who need it, in my spare time. My part is called **[S-Aloha](https://github.com/chrraj7/S-Aloha/tree/pub/en)**; the project will always matter more than whoever maintains it.
 
-### 🤝 Contribuer · <sub>*Join in*</sub>
+S-Aloha was born from a need: to offer a simple, free, self-hosted alternative for running an information system day to day, helping to make it NIS 2 compliant, and getting ready to rebuild it when things go wrong.
 
-Toute contribution est la bienvenue, même modeste.
-<sub>*Any contribution is welcome, however small.*</sub>
+Its core features cover the ITIL practices, the CMDB and compliance. Optional features, which each organisation turns on or leaves off, help triage tickets, keep the CMDB up to date, and open S-Aloha to its users' assistants.
 
-- 🌱 Pour commencer · <sub>*first steps*</sub> : [`good first issue`](https://github.com/chrraj7/S-Aloha/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [`help wanted`](https://github.com/chrraj7/S-Aloha/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
-- 💬 Idées et questions · <sub>*ideas and questions*</sub> : [Discussions](https://github.com/chrraj7/S-Aloha/discussions)
-- 🔒 Faille de sécurité · <sub>*security issue*</sub> : [signalement privé](https://github.com/chrraj7/S-Aloha/security/advisories/new)
-- 💛 Soutenir · <sub>*support*</sub> : [GitHub Sponsors](https://github.com/sponsors/chrraj7) · [comment ça marche](https://github.com/chrraj7/S-Aloha/blob/main/docs/soutenir.md) — <sub>*S-Aloha stays free: no paid edition, no locked feature.*</sub>
+To prepare a rebuild, S-Aloha maps the information system in three tiers. Here is my own map.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/reconstruction-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/reconstruction-en-light.svg">
+  <img alt="Rebuild plan, bottom up: first the foundation (free software, self-hosted, spare time), then the S-Aloha solution, then the purpose: being useful to society. Estimated time: as long as it takes." src="assets/reconstruction-en-light.svg" width="100%">
+</picture>
+
+| Rebuild plan | |
+|---|---|
+| **Tier 2 · Purpose** | Bring something useful to society, help those who need it |
+| **Tier 1 · Solution** | [S-Aloha](https://github.com/chrraj7/S-Aloha/tree/pub/en), a free ITSM platform that helps run an information system day to day and rebuild it after an attack <br> [![Latest version](https://img.shields.io/github/v/release/chrraj7/S-Aloha?style=flat-square&label=version&color=0284C7)](https://github.com/chrraj7/S-Aloha/releases/latest) · [Documentation](https://chrraj7.github.io/S-Aloha/en/) · [Mobile app](https://github.com/chrraj7/S-Aloha-mobile) |
+| **Tier 0 · Foundation** | Free software, self-hosted, no paid edition; my spare time |
+| **Rebuild order** | The foundation, the solution, then the purpose. A good product first |
+| **Single point of failure** | The maintainer |
+| **Fallback plan** | You: [`good first issue`](https://github.com/chrraj7/S-Aloha/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [`help wanted`](https://github.com/chrraj7/S-Aloha/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) · [Discussions](https://github.com/chrraj7/S-Aloha/discussions) · [GitHub Sponsors](https://github.com/sponsors/chrraj7) |
 
 <div align="center"><sub>Libre et souverain · <i>Free and sovereign</i></sub></div>
